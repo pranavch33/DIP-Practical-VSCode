@@ -1,0 +1,11 @@
+Image,PSNR_dB
+Gaussian_Noise,22.1573
+Gaussian_Noise_Mean_5x5,30.3303
+Gaussian_Noise_Gaussian_5x5,31.0035
+Gaussian_Noise_Median_5,30.0135
+Gaussian_Noise_Bilateral,31.0267
+Salt_Pepper_Noise,18.2693
+Salt_Pepper_Noise_Mean_5x5,28.4133
+Salt_Pepper_Noise_Gaussian_5x5,27.9898
+Salt_Pepper_Noise_Median_5,32.6160
+Salt_Pepper_Noise_Bilateral,24.0919
